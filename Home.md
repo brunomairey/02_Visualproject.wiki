@@ -7,6 +7,9 @@ The idea of the project is to have a timetable in which you can have an overview
 **History**
 I code this project in a fast way last year in november and december without thinking too much about architecture. Now that I am thinking of rewriting it with more knowledge, I am facing this how can I solve it in a good architectural way.
 
+**Tools**
+I used xampp in order to work with phpmydamin and create a database with it.
+
 **Technical specifications:**
 
 I started this project with a php my admin database and pushed some projects inside it. I had also a fix calendar with not the right functionnality and the project is developed in a plain js version. I also added an easy authentication system in which you can see what are your projects
