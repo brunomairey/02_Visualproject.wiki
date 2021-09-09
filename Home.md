@@ -17,5 +17,6 @@ I started this project with a php my admin database and pushed some projects ins
 **Open Questions:**
 
 - Which Frontend solutions would you think about for this kind of projects ? (react, angular, svelte)
+- Waht would be a good calendar library framework for this kind of projects ?
 - Which backend solutions (prisma, postgres ... ?) and how to build a CI environment ?
 - Which functionnality are missing ? Would such a tool be useful in your company ? How do you work with the issue ?
